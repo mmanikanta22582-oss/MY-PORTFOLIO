@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G.Manikanta Charan | Full-Stack Developer & AI Builder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Particle & Red Nebula Canvas -->
+  <canvas id="space-canvas"></canvas>
+
+  <!-- 0 to 100% Preloader Screen -->
+  <div id="preloader">
+    <div class="loader-top">
+      <div class="loader-counter" id="loader-percent">0</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+    </div>
+    <div class="loader-tagline">
+      THE <span>DEVELOPER</span> WHO TURNS <span>IDEAS</span><br>
+      INTO <span>SOFTWARE</span>
+    </div>
+    <div class="loader-bottom">INITIALIZING PORTFOLIO SYSTEM...</div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#" class="logo">G.Manikanta Charan</a>
+    <ul class="nav-links">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn-red">Hire Me</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Cybersecurity & Software Developer</div>
+      <h1 class="hero-name">G.Manikanta Charan</h1>
+      <div class="hero-role">FULL-STACK DEVELOPER &amp; <span>AI BUILDER</span></div>
+      <p class="hero-desc">Building intelligent software that solves real problems. Specialized in full-stack applications, AI pipelines, and interactive 3D web experiences.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-red">Explore My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+     <div class="hero-image-wrap">
+  <div class="hero-glow-circle"></div>
+  <div class="hero-rim-light"></div>
+  <img src="c:\Users\mmani\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\82F5F3DD5BB8A9032287F5753135091309A3689D\transfers\2026-49\WhatsApp Image 2026-12-08 at 10.36.58 AM.jpeg" alt="G.Manikanta Charan Portrait" />
+</div>
+
+  </section>
+
+  <!-- Animated Stats Section  -->
+  <section class="stats-section reveal">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <h3><span class="counter" data-target="10">0</span><span>+</span></h3>
+        <p>Software Projects Built</p>
+      </div>
+      <div class="stat-item">
+        <h3><span class="counter" data-target="10">0</span><span>+</span></h3>
+        <p>Technologies Used</p>
+      </div>
+      <div class="stat-item">
+        <h3><span class="counter" data-target="1">0</span><span>+</span></h3>
+        <p>Cybersecurity Projects</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (9 Cards) -->
+  <section id="projects" class="reveal">
+    <div class="center-header">
+      <span class="section-subtitle">Featured Work</span>
+      <h2 class="section-title">PROJECTS<span>.</span></h2>
+    </div>
+
+    <div class="projects-grid">
+      <div class="glass-card project-card" data-title="SensorTrust Lab" data-desc="Real-time industrial IoT sensor anomaly detection platform using machine learning and WebSockets." data-stack="Python, FastAPI, React, TimescaleDB">
+        <div class="project-preview">
+          <span class="preview-num">01</span>
+          <span class="preview-badge">AI</span>
+        </div>
+        <h4>HELPNEAR APP</h4>
+        <p>Mobile application for helping people in situations like plumbing, electrical work, etc.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">React</span></div>
+      </div>
+
+      <div class="glass-card project-card" data-title="System Performance" data-desc="Low-level CPU/GPU telemetry monitor and automated hardware benchmarking suite." data-stack="C++, Node.js, WebSockets, Electron">
+        <div class="project-preview">
+          <span class="preview-num">02</span>
+          <span class="preview-badge">traker</span>
+        </div>
+        <h4>MTracker</h4>
+        <p>it is a mobile application for tracking and managing the bus system of our college.</p>
+        <div class="tags"><span class="tag">html,css,js</span><span class="tag">NoSQL</span><span class="tag">Web</span></div>
+      </div>
+
+      <div class="glass-card project-card" data-title="Data Visualization" data-desc="Enterprise business intelligence dashboard with live SQL query builder and custom charts." data-stack="React, D3.js, PostgreSQL, Tailwind">
+        <div class="project-preview">
+          <span class="preview-num">03</span>
+          <span class="preview-badge">Canteen ordering system</span>
+        </div>
+        <h4>Canteen ordering system</h4>
+        <p>Intuitive platform for managing canteen orders and inventory.</p>
+        <div class="tags"><span class="tag">html,css,js</span><span class="tag">D3.js</span><span class="tag">PostgreSQL</span></div>
+      </div>
+
+      <div class="glass-card project-card" data-title="Network Security Monitor" data-desc="Automated deep-packet inspection tool with real-time intrusion alerts and firewall rules." data-stack="Python, Scapy, Docker, Linux">
+        <div class="project-preview">
+          <span class="preview-num">04</span>
+          <span class="preview-badge">Library Management System</span>
+        </div>
+        <h4>Library Management System</h4>
+        <p>A comprehensive solution for managing library resources and user interactions.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Linux</span></div>
+      </div>
+
+      <div class="glass-card project-card" data-title="Edge IoT Testbed" data-desc="Distributed MQTT broker and firmware over-the-air update manager for edge devices." data-stack="MQTT, Python, Redis, React">
+        <div class="project-preview">
+          <span class="preview-num">05</span>
+          <span class="preview-badge">Train Timetable tracker</span>
+        </div>
+        <h4>Train Timetable tracker</h4>
+        <p>A mobile application for tracking and managing train schedules and delays.</p>
+        <div class="tags"><span class="tag">MQTT</span><span class="tag">html,css,js</span><span class="tag">Redis</span></div>
+      </div>
+
+      <div class="glass-card project-card" data-title="AI Workflow Engine" data-desc="Retrieval-Augmented Generation (RAG) document assistant with multi-agent task routing." data-stack="OpenAI API, LangChain, FastAPI, Qdrant">
+        <div class="project-preview">
+          <span class="preview-num">06</span>
+          <span class="preview-badge">example project</span>
+        </div>
+        <h4>Example Project</h4>
+        <p>A simple example project to demonstrate basic functionality.</p>
+        <div class="tags"><span class="tag">OpenAI</span><span class="tag">LangChain</span><span class="tag">FastAPI</span></div>
+      </div>
+
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="reveal">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-subtitle">Who I Am</span>
+        <h2 class="section-title">ABOUT ME<span>.</span></h2>
+        <p>I'm a Computer Science Engineering student and independent developer who builds full-stack and iam pushing my btech in MALLA REDDY UNIVERSITY.</p>
+        <p>Focused on creating practical tools that automate work and scale seamlessly from MVP to production.</p>
+
+        <span class="about-sublabel">Core Stack</span>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">HTMLL5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">example</span>
+        </div>
+
+        <span class="about-sublabel">Focus Areas</span>
+        <div class="tags">
+          <span class="tag">Full-Stack Development</span>
+          <span class="tag">Backend Engineering</span>
+     
+        </div>
+      </div>
+
+      <div>
+       <div class="profile-tilt-card" id="tilt-card">
+  <div class="card-img-wrap">
+    <img src="c:\Users\mmani\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\82F5F3DD5BB8A9032287F5753135091309A3689D\transfers\2026-49\WhatsApp Image 2026-12-08 at 10.36.58 AM.jpeg" alt="Profile Card" />
+  </div>
+  <h4>G.Manikanta Charan</h4>
+  <span>Full-Stack Developer</span>
+</div>
+
+    </div>
+  </section>
+
+ 
+
+  <!-- Technical Skills Section -->
+  <section id="skills" class="reveal">
+    <div class="center-header">
+      <span class="section-subtitle">Expertise</span>
+      <h2 class="section-title">TECHNICAL SKILLS<span>.</span></h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="glass-card skill-card">
+        <h4>Full-Stack Development</h4>
+        <div class="tags"><span class="tag">React</span><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span></div>
+      </div>
+
+      <div class="glass-card skill-card">
+        <h4>Software Engineering</h4>
+        <div class="tags"><span class="tag">Git</span><span class="tag">Docker</span><span class="tag">Linux</span><span class="tag">CI/CD</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Section -->
+  <section class="reveal">
+    <div class="center-header">
+      <span class="section-subtitle">Tools &amp; Frameworks</span>
+      <h2 class="section-title">MY TECH STACK<span>.</span></h2>
+    </div>
+
+    <div class="stack-grid">
+      <div class="glass-card stack-item"><span>🐍</span>Python</div>
+      <div class="glass-card stack-item"><span>⚡</span>HTML5</div>
+      <div class="glass-card stack-item"><span>🐘</span>CSS3</div>
+      <div class="glass-card stack-item"><span>🟦</span>JavaScript</div>
+      <div class="glass-card stack-item"><span>🐳</span>example</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="reveal">
+    <div class="center-header">
+      <span class="section-subtitle">Get In Touch</span>
+      <h2 class="section-title">CONTACT<span>.</span></h2>
+    </div>
+
+    <div class="contact-container">
+      <div class="contact-links">
+        <a href="mailto:mmanikanta@gmail.com" class="glass-card contact-row">
+          <div><small>Email</small><strong>mmanikanta@gmail.com</strong></div>
+          <span>↗</span>
+        </a>
+        <a href="https://github.com" target="_blank" class="glass-card contact-row">
+          <div><small>GitHub</small><strong>github.com/manikanta-charan</strong></div>
+          <span>↗</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="glass-card contact-row">
+          <div><small>LinkedIn</small><strong>linkedin.com/in/manikanta-charan</strong></div>
+          <span>↗</span>
+        </a>
+      </div>
+      <form class="glass-card form-box" id="contact-form">
+  <div class="form-group">
+    <label for="name">Your Name</label>
+    <input type="text" id="name" placeholder="Enter your name" required />
+  </div>
+  <div class="form-group">
+    <label for="email">Your Email</label>
+    <input type="email" id="email" placeholder="you@example.com" required />
+  </div>
+  <div class="form-group">
+    <label for="message">Message &amp; Project Brief</label>
+    <textarea id="message" rows="4" placeholder="Tell me about your idea, timeline, and what you need built..." required></textarea>
+  </div>
+  <div class="form-submit">
+    <button type="submit" class="btn-red">Send Message</button>
+  </div>
+</form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <span class="logo">G.Manikanta Charan</span>
+      <p>© 2026 G.Manikanta Charan. All Rights Reserved.</p>
+      <a href="#home" class="back-top">Back to Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="glass-card modal-box">
+      <button class="modal-close" id="modal-close">&times;</button>
+      <span class="section-subtitle">Project Overview</span>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-desc">Project description goes here.</p>
+      <div class="modal-stack">
+        <strong>Tech Stack:</strong> <span id="modal-stack"></span>
+      </div>
+      <div class="modal-actions">
+        <a href="#contact" class="btn-red" id="modal-inquire">Request Similar Build</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
